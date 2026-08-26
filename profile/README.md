@@ -45,4 +45,3 @@ Entre as principais funcionalidades estão:
 | [cashlens-api](https://github.com/CashLens-Project/cashlens-api) | Backend Spring Boot, regras de negócio, persistência, segurança e integração com IA. |
 | [CashLens-Front](https://github.com/CashLens-Project/CashLens-Front) | Interface web em React para uso das funcionalidades do sistema. |
 | [CashLens-Docs](https://github.com/CashLens-Project/CashLens-Docs) | Documentação geral do projeto, incluindo visão, requisitos, arquitetura, casos de uso e protótipos. |
-| [CashLens_Docs_Teste_Software](https://github.com/CashLens-Project/CashLens_Docs_Teste_Software) | Documentos utilizados na disciplina de Teste de Software. |
