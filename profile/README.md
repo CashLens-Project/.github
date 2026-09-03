@@ -1,6 +1,6 @@
 # CashLens
 
-O **CashLens** é uma plataforma de gestão financeira para pequenos negócios. O sistema centraliza vendas e despesas, transforma os registros em indicadores de desempenho e oferece recursos para acompanhar a saúde financeira da operação.
+O **CashLens** é uma plataforma de gestão financeira desenvolvida para empresas de diferentes portes. O sistema centraliza vendas e despesas, transforma os registros em indicadores de desempenho e oferece recursos para acompanhar a saúde financeira da operação.
 
 ## Visão Geral
 
@@ -37,11 +37,3 @@ Entre as principais funcionalidades estão:
 - PostgreSQL com pgvector
 - Keycloak
 - LangChain4j e Gemini API
-
-## Repositórios
-
-| Repositório | Descrição |
-| --- | --- |
-| [cashlens-api](https://github.com/CashLens-Project/cashlens-api) | Backend Spring Boot, regras de negócio, persistência, segurança e integração com IA. |
-| [CashLens-Front](https://github.com/CashLens-Project/CashLens-Front) | Interface web em React para uso das funcionalidades do sistema. |
-| [CashLens-Docs](https://github.com/CashLens-Project/CashLens-Docs) | Documentação geral do projeto, incluindo visão, requisitos, arquitetura, casos de uso e protótipos. |
