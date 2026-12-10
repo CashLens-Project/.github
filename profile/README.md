@@ -1,39 +1,21 @@
 # CashLens
 
-O **CashLens** é uma plataforma de gestão financeira desenvolvida para empresas de diferentes portes. O sistema centraliza vendas e despesas, transforma os registros em indicadores de desempenho e oferece recursos para acompanhar a saúde financeira da operação.
+O CashLens é um sistema web de gestão financeira para empresas de diferentes portes, com recursos para organizar as contas do dia a dia e acompanhar o resultado do negócio.
 
-## Visão Geral
+## Visão geral
 
-O CashLens permite importar ou cadastrar movimentações financeiras, analisar resultados por período e visualizar indicadores como receita, despesas, custos, margem operacional e fluxo de caixa. A aplicação também conta com uma assistente de IA para apoiar consultas, diagnósticos, previsões e simulações com base nos dados cadastrados.
-
-Entre as principais funcionalidades estão:
-
-- dashboard financeiro com indicadores consolidados;
-- DRE e análise waterfall do resultado;
-- importação de vendas e despesas com preview antes da confirmação;
-- cadastro e ajuste manual de movimentações;
-- histórico de importações, tratamento de inconsistências e rollback;
-- autenticação e controle de acesso;
-- assistente de IA com consultas financeiras, embeddings semânticos e ferramentas especializadas.
+- Registrar vendas e despesas, acompanhar o vencimento das contas a pagar e a receber e consultar no extrato o que entrou e saiu do caixa.
+- Importar planilhas CSV e XLSX. O usuário associa as colunas aos campos do sistema e revisa os lançamentos antes de confirmar a importação.
+- Acompanhar receitas, custos, despesas e margem, comparar o resultado entre meses e exportar relatórios.
+- Usar o CashLens AI para analisar os lançamentos, fazer previsões com base no histórico e simular cenários antes de tomar decisões financeiras.
 
 ## Tecnologias
 
-### Frontend
-
-- React
-- Vite
-- React Router
-- Axios
-- Zustand
-- ECharts
-
-### Backend
-
-- Java 17
-- Spring Boot
-- Spring Security e OAuth2 Resource Server
-- Spring Data JPA
-- Flyway
-- PostgreSQL com pgvector
-- Keycloak
-- LangChain4j e Gemini API
+| Área | Tecnologias |
+| --- | --- |
+| Interface web | React |
+| API | Java 17 e Spring Boot |
+| Dados e migrações | PostgreSQL e Flyway |
+| Autenticação | Keycloak |
+| Integrações | Gemini para IA, Asaas para cobranças e Resend para e-mails |
+| Implantação | Docker e Nginx |
